@@ -5,7 +5,7 @@ import (
 	"sort"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
+	coordination "github.com/justusperillieux/distributed-coordination"
 )
 
 type memberRecord struct {

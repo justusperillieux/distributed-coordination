@@ -4,9 +4,9 @@ import (
 	"testing"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
-	"github.com/justusschock/distributed-coordination/conformance"
-	"github.com/justusschock/distributed-coordination/memory"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	"github.com/justusperillieux/distributed-coordination/conformance"
+	"github.com/justusperillieux/distributed-coordination/memory"
 )
 
 // Backend authors call Run from a test in their package, returning a fresh

@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
+	coordination "github.com/justusperillieux/distributed-coordination"
 )
 
 // Backend is the in-memory reference backend. Its zero value is not usable;

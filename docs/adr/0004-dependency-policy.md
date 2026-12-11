@@ -14,7 +14,7 @@ Recorded retrospectively for the first public release. Coordination code
 is imported by many other libraries (job runners, caches, session stores,
 storage adapters). Every dependency it declares becomes a dependency of
 all of them. The module has exactly two non-standard-library
-dependencies: `github.com/justusschock/concurrency` and
+dependencies: `github.com/justusperillieux/concurrency` and
 `golang.org/x/sys`.
 
 ## Decision drivers

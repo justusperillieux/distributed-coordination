@@ -8,6 +8,13 @@ While the major version is `0`, a minor release may break the API.
 
 ## [Unreleased]
 
+### Changed
+
+- The module path is now `github.com/justusperillieux/distributed-coordination`. Update imports
+  from `github.com/justusschock/distributed-coordination`.
+- Requires `github.com/justusperillieux/concurrency` v0.2.0, its first
+  release at the new path.
+
 ## [0.1.0] - 2026-10-18
 
 First public release.
@@ -37,5 +44,5 @@ First public release.
 
 Requires Go 1.25 or newer.
 
-[Unreleased]: https://github.com/justusschock/distributed-coordination/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/justusschock/distributed-coordination/releases/tag/v0.1.0
+[Unreleased]: https://github.com/justusperillieux/distributed-coordination/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/justusperillieux/distributed-coordination/releases/tag/v0.1.0

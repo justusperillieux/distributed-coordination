@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
-	"github.com/justusschock/distributed-coordination/file"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	"github.com/justusperillieux/distributed-coordination/file"
 )
 
 func ExampleNewBackend() {

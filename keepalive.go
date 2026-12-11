@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/justusschock/concurrency"
+	"github.com/justusperillieux/concurrency"
 )
 
 // KeepAlive renews lease with ttl immediately and then every ttl/3 (at least

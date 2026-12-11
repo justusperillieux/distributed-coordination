@@ -16,4 +16,4 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/justusschock/distributed-coordination
+        - github.com/justusperillieux/distributed-coordination
